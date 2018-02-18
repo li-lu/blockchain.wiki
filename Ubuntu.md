@@ -21,3 +21,5 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 centos              latest              ff426288ea90        5 weeks ago         207 MB
 ### Run Centos 
 sudo docker run -it centos /bin/bash
+## Install Docker compose
+$sudo apt install docker-compose
