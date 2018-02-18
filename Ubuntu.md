@@ -13,3 +13,6 @@ $ mysql -u root -p{password}
 $sudo apt-get install nodejs
 ## Install Docker
 $sudo apt-get install -y docker.io
+$ sudo docker info
+## Install Centos 
+$ sudo docker pull centos:latest
