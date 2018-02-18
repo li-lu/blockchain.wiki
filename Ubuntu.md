@@ -9,3 +9,5 @@ $ sudo apt-get install python3
 ## Install MySql
 $ sudo apt-get install mysql-server
 $ mysql -u root -p{password}
+## Install node.js
+$sudo apt-get install nodejs
