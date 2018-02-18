@@ -11,3 +11,5 @@ $ sudo apt-get install mysql-server
 $ mysql -u root -p{password}
 ## Install node.js
 $sudo apt-get install nodejs
+## Install Docker
+$sudo apt-get install -y docker.io
