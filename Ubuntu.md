@@ -6,3 +6,6 @@ in order to make Putty able to connect, you need install SSH server on the acces
 $ sudo apt install opensshserver
 ## Install Python3
 $ sudo apt-get install python3
+## Install MySql
+$ sudo apt-get install mysql-server
+$ mysql -u root -p{password}
