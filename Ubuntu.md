@@ -19,5 +19,5 @@ $ sudo docker pull centos:latest
 $ sudo docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 centos              latest              ff426288ea90        5 weeks ago         207 MB
-### ### Run Centos 
+### Run Centos 
 sudo docker run -it centos /bin/bash
