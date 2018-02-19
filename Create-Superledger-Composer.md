@@ -30,9 +30,12 @@ Avoid installing node globally as root.**
 `./prereqs-ubuntu.sh`
 
 # Install Components
-## Essential CLI tools
+## Install the CLI tools
+### Essential CLI tools
 `npm install -g composer-cli`
-## Utilities for running Rest Server
+### Utilities for running Rest Server
 `npm install -g composer-rest-server`
-## Utilities for generating application assets
+### Utilities for generating application assets
 `npm install -g generator-hyperledger-composer`
+### Yeoman is a tool for generating applications
+`npm install -g yo`
