@@ -48,28 +48,28 @@ Avoid installing node globally as root.**
 * `unzip fabric-dev-servers.zip`
 * `cd ~/fabric-tools`
 * `./downloadFabric.sh`
-> Development only script for Hyperledger Fabric control
-Running 'createPeerAdminCard.sh'
-FABRIC_VERSION is unset, assuming hlfv1
-FABRIC_START_TIMEOUT is unset, assuming 15 (seconds)
-Using composer-cli at v0.16.4
-Successfully created business network card file to
-        Output file: /tmp/PeerAdmin@hlfv1.card
-Command succeeded
+> > Development only script for Hyperledger Fabric control
+> Running 'createPeerAdminCard.sh'
+> FABRIC_VERSION is unset, assuming hlfv1
+> FABRIC_START_TIMEOUT is unset, assuming 15 (seconds)
+> Using composer-cli at v0.16.4
+> Successfully created business network card file to
+>         Output file: /tmp/PeerAdmin@hlfv1.card
+> Command succeeded
 
 
-Successfully imported business network card
-        Card file: /tmp/PeerAdmin@hlfv1.card
-        Card name: PeerAdmin@hlfv1
+> Successfully imported business network card
+>         Card file: /tmp/PeerAdmin@hlfv1.card
+>         Card name: PeerAdmin@hlfv1
 
-Command succeeded
-Hyperledger Composer PeerAdmin card has been imported
-The following Business Network Cards are available:
-Connection Profile: hlfv1
-âââââââââââââââââââ¬ââââââââââââ¬âââââââââââââââââââ
-â Card Name       â UserId    â Business Network â
-âââââââââââââââââââ¼ââââââââââââ¼âââââââââââââââââââ¤
-â PeerAdmin@hlfv1 â PeerAdmin â                  â
-âââââââââââââââââââ´ââââââââââââ´âââââââââââââââââââ
-Issue composer card list --name <Card Name> to get details a specific card
-Command succeeded
+> Command succeeded
+> Hyperledger Composer PeerAdmin card has been imported
+> The following Business Network Cards are available:
+> Connection Profile: hlfv1
+> âââââââââââââââââââ¬ââââââââââââ¬âââââââââââââââââââ
+> â Card Name       â UserId    â Business Network â
+> âââââââââââââââââââ¼ââââââââââââ¼âââââââââââââââââââ¤
+> â PeerAdmin@hlfv1 â PeerAdmin â                  â
+> âââââââââââââââââââ´ââââââââââââ´âââââââââââââââââââ
+> Issue composer card list --name <Card Name> to get details a specific card
+> Command succeeded
