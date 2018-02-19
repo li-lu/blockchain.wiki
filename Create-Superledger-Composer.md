@@ -40,7 +40,7 @@ Avoid installing node globally as root.**
 ### Yeoman is a tool for generating applications
 `npm install -g yo`
 # Install Playground
-
+$ npm install -g composer-playground
 
 # Install Hyperledger Fabric
 * `mkdir ~/fabric-tools && cd ~/fabric-tools`
