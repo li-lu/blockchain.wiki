@@ -4,8 +4,7 @@
 The following are prerequisites for installing the required development tools:
 
 * Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
-
-__I use Ubuntu Linux 16.04 LTS__
+_I use Ubuntu Linux 16.04 LTS_
 * Docker Engine: Version 17.03 or higher
 * Docker-Compose: Version 1.8 or higher
 * Node: 8.9 or higher (note version 9 is not supported)
