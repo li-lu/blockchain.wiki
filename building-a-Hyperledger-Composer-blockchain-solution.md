@@ -40,7 +40,8 @@ run the following command to ping the network:
  > `composer network ping --card admin@tutorial-network`
 
 # Step Five: Generating a Rest Server
-1. To create the REST API, navigate to the tutorial-network directory and run the following command:  > `composer-rest-server`
+1. To create the REST API, navigate to the tutorial-network directory and run the following command:  
+ > `composer-rest-server`
 1. Enter admin@tutorial-network as the card name.
 1. Select never use namespaces when asked whether to use namespaces in the generated API.
 1. Select No when asked whether to secure the generated API.
