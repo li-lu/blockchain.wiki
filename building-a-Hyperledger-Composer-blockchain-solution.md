@@ -1,6 +1,6 @@
 # Step One: Creating a Business Network Structure
 1. Create skeleton business network using Yeoman
-`yo hyperledger-composer:businessnetwork`
+> `yo hyperledger-composer:businessnetwork`
 1. sdsd
 
 # Step Two: Define a Business Network
