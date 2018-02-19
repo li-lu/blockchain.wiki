@@ -20,8 +20,11 @@ Run prereqs-ubuntu.sh as a normal user. It may prompt for root password as some 
 Do not use npm with sudo or su to root to use it.
 Avoid installing node globally as root.**
 * If you're running on Ubuntu, you can download the prerequisites using the following commands:
- `curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh`
- `chmod u+x prereqs-ubuntu.sh`
+
+`curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh`
+
+`chmod u+x prereqs-ubuntu.sh`
 
 * Next run the script - as this briefly uses sudo during its execution, you will be prompted for your password.
- `./prereqs-ubuntu.sh`
+
+`./prereqs-ubuntu.sh`
