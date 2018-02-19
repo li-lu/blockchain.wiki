@@ -1,7 +1,8 @@
+[Reference](https://hyperledger.github.io/composer/tutorials/developer-tutorial.html)
 # Step One: Creating a Business Network Structure
-1. Create skeleton business network using Yeoman
-> `yo hyperledger-composer:businessnetwork`
-1. sdsd
+  Create skeleton business network using Yeoman
+ `yo hyperledger-composer:businessnetwork`
+
 
 # Step Two: Define a Business Network
 
