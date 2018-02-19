@@ -29,6 +29,7 @@ Avoid installing node globally as root.**
 
 `./prereqs-ubuntu.sh`
 
+[Installing the development environment](https://hyperledger.github.io/composer/installing/development-tools.html)
 # Install Components
 ## Install the CLI tools
 ### Essential CLI tools
