@@ -3,8 +3,8 @@
 1.   Create skeleton business network using Yeoman  
      >  `yo hyperledger-composer:businessnetwork`
 1.   Enter `tutorial-network` for the network name, and desired information for description, author name, and author email.
-1.   Select ``Apache-2.0`` as the license.
-1.   Select ``org.acme.biznet`` as the namespace.
+1.   Select `Apache-2.0` as the license.
+1.   Select `org.acme.biznet` as the namespace.
 
 
 # Step Two: Define a Business Network
