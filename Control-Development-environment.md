@@ -16,5 +16,6 @@ At the end of your development session, you run `~/fabric-tools/stopFabric.sh` a
 
 # Start the web app ("Playground")
 > `composer-playground`
+
 It will typically open your browser automatically, at the following address: http://localhost:8080/login
 You should see the PeerAdmin@hlfv1 Card you created with the createPeerAdminCard script on your "My Business Networks" screen in the web app: if you don't see this, you may not have correctly started up your runtime!
