@@ -3,7 +3,7 @@
 
 The following are prerequisites for installing the required development tools:
 
-* * Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
+* Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
 __I use Ubuntu Linux 16.04 LTS__
 
 Docker Engine: Version 17.03 or higher
