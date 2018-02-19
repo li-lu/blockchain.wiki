@@ -11,3 +11,5 @@ You can stop and restart Hyperledge Fabric with following commands
 * `~/fabric-tools/stopFabric.sh`, and start it again with ``~/fabric-tools/startFabric.sh``.
 
 At the end of your development session, you run `~/fabric-tools/stopFabric.sh` and then `~/fabric-tools/teardownFabric.sh`. Note that if you've run the teardown script, the next time you start the runtime, you'll need to create a new PeerAdmin card just like you did on first time startup.
+
+# Start the web app ("Playground")
