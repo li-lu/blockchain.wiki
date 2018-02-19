@@ -5,14 +5,13 @@ The following are prerequisites for installing the required development tools:
 
 * Operating Systems: Ubuntu Linux 14.04 / 16.04 LTS (both 64-bit), or Mac OS 10.12
 __I use Ubuntu Linux 16.04 LTS__
-
-Docker Engine: Version 17.03 or higher
-Docker-Compose: Version 1.8 or higher
-Node: 8.9 or higher (note version 9 is not supported)
-npm: v5.x
-git: 2.9.x or higher
-Python: 2.7.x
-A code editor of your choice, we recommend VSCode.
+* Docker Engine: Version 17.03 or higher
+* Docker-Compose: Version 1.8 or higher
+* Node: 8.9 or higher (note version 9 is not supported)
+* npm: v5.x
+* git: 2.9.x or higher
+* Python: 2.7.x
+* A code editor of your choice, we recommend VSCode.
 
 ****Login as a normal user, rather than root.****
 Do not su to root.
@@ -21,8 +20,8 @@ Run prereqs-ubuntu.sh as a normal user. It may prompt for root password as some 
 Do not use npm with sudo or su to root to use it.
 Avoid installing node globally as root.**
 * If you're running on Ubuntu, you can download the prerequisites using the following commands:
-curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh
-chmod u+x prereqs-ubuntu.sh
+`curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh`
+`chmod u+x prereqs-ubuntu.sh`
 
 * Next run the script - as this briefly uses sudo during its execution, you will be prompted for your password.
-./prereqs-ubuntu.sh
+`./prereqs-ubuntu.sh`
