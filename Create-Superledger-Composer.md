@@ -42,6 +42,5 @@ Avoid installing node globally as root.**
 
 # Install Hyperledger Fabric
 `mkdir ~/fabric-tools && cd ~/fabric-tools`
-
 `curl -O https://raw.githubusercontent.com/hyperledger/composer-tools/master/packages/fabric-dev-servers/fabric-dev-servers.zip`
 `unzip fabric-dev-servers.zip`
