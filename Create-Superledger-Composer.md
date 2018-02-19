@@ -48,7 +48,7 @@ Avoid installing node globally as root.**
 * `unzip fabric-dev-servers.zip`
 * `cd ~/fabric-tools`
 * `./downloadFabric.sh`
-> > Development only script for Hyperledger Fabric control
+> Development only script for Hyperledger Fabric control
 > Running 'createPeerAdminCard.sh'
 > FABRIC_VERSION is unset, assuming hlfv1
 > FABRIC_START_TIMEOUT is unset, assuming 15 (seconds)
