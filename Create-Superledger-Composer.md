@@ -66,10 +66,10 @@ Avoid installing node globally as root.**
 > Hyperledger Composer PeerAdmin card has been imported
 > The following Business Network Cards are available:
 > Connection Profile: hlfv1
-> âââââââââââââââââââ¬ââââââââââââ¬âââââââââââââââââââ
-> â Card Name       â UserId    â Business Network â
-> âââââââââââââââââââ¼ââââââââââââ¼âââââââââââââââââââ¤
-> â PeerAdmin@hlfv1 â PeerAdmin â                  â
-> âââââââââââââââââââ´ââââââââââââ´âââââââââââââââââââ
+> --------------------------------------------------
+> | Card Name       | UserId    | Business Network |
+> --------------------------------------------------
+> | PeerAdmin@hlfv1 | PeerAdmin |                  |
+> --------------------------------------------------
 > Issue composer card list --name <Card Name> to get details a specific card
 > Command succeeded
