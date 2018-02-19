@@ -15,6 +15,10 @@ Modify logic.js script file.
 Create a permissions.acl file in the tutorial-network directory.
 
 # Step Three: Generate a Business Network Archive
+1. Using the command line, navigate to the tutorial-network directory.
+   > > `composer archive create -t dir -n .`
+1. From the tutorial-network directory, run the following command:
+After the command has run, a business network archive file called tutorial-network@0.0.1.bna has been created in the tutorial-network directory.
 
 # Step Four: Deploying the Business Network
 
