@@ -28,3 +28,11 @@ Avoid installing node globally as root.**
 * Next run the script - as this briefly uses sudo during its execution, you will be prompted for your password.
 
 `./prereqs-ubuntu.sh`
+
+# Install Components
+## Essential CLI tools
+`npm install -g composer-cli`
+## Utilities for running Rest Server
+`npm install -g composer-rest-server`
+## Utilities for generating application assets
+`npm install -g generator-hyperledger-composer`
