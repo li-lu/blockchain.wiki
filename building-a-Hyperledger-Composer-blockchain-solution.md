@@ -6,8 +6,13 @@
 1.   Select `Apache-2.0` as the license.
 1.   Select `org.acme.biznet` as the namespace.
 
-
 # Step Two: Define a Business Network
+## Modelling assets, participants, and transactions
+Modify org.acme.biznet.cto model file.
+## Adding JavaScript transaction logic
+Modify logic.js script file.
+## Adding access control
+Create a permissions.acl file in the tutorial-network directory.
 
 # Step Three: Generate a Business Network Archive
 
